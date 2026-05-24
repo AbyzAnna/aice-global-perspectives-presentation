@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AICE Global Perspectives AS — Presentation</title>
+  <meta name="description" content="Interactive AICE Global Perspectives AS presentation: neurobiological interventions, minority stress, and adolescent sleep. Includes text-to-PPTX converter." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js" defer></script>
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="pptx-export.js" defer></script>
+</head>
+<body>
+
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <span class="brand-mark">AICE Global Perspectives AS</span>
+        <span class="brand-sep">·</span>
+        <span class="brand-sub">9239/03 Individual Presentation</span>
+      </div>
+      <div class="top-actions">
+        <button class="btn" id="btn-print">Print / Save PDF</button>
+        <button class="btn btn-primary" id="btn-export-top">Export this deck → PPTX</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h4>Contents</h4>
+      <ul class="toc" id="toc"></ul>
+    </aside>
+
+    <section>
+      <div class="stage">
+        <div id="slide" class="slide"></div>
+
+        <div class="slide-footer">
+          <button class="nav-btn" id="prev">← Previous</button>
+          <span class="slide-counter" id="counter"></span>
+          <button class="nav-btn" id="next">Next →</button>
+        </div>
+
+        <button class="notes-toggle" id="notes-toggle">
+          <span class="chev">▸</span>
+          <span>Speaker notes (narration script)</span>
+        </button>
+        <div class="notes-body" id="notes-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="converter" id="converter">
+    <div class="converter-card">
+      <h2>Text → PPTX converter</h2>
+      <p class="lede">
+        Paste any narration, outline, or essay below and download a fully editable .pptx.
+        Use the simple format shown underneath — one block per slide.
+      </p>
+
+      <textarea id="converter-input" spellcheck="false"></textarea>
+
+      <div class="converter-actions">
+        <button class="btn btn-accent" id="btn-convert">Convert &amp; download .pptx</button>
+        <button class="btn" id="btn-load-sample">Load my IRR as sample</button>
+        <button class="btn" id="btn-clear">Clear</button>
+        <span style="margin-left:auto;font-size:12px;color:var(--ink-soft);">
+          Filename: <strong id="filename-preview">June2026_9239_03_U0444_####_Presentation.pptx</strong>
+        </span>
+      </div>
+
+      <div class="format-hint">Format:
+# Slide title goes on a line starting with #
+Bullets are lines starting with - or *
+> Lines starting with &gt; become speaker notes
+--- (three dashes) starts a new slide
+
+Example:
+# My research question
+- Bullet one
+- Bullet two
+&gt; This is what I'll say out loud.
+---
+# Next slide
+- ...</div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    Anna Abyzova · AICE Global Perspectives AS · 9239/03 · Centre U0444 · Session June 2026
+  </footer>
+
+  <div id="toast-host"></div>
+</body>
+</html>
